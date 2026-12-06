@@ -1,0 +1,212 @@
+/* Meow */ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>socat</title>
+<meta name="description" content="I'm gay">
+<meta name="color-scheme" content="dark">
+<style>
+  /* Catppuccin Mocha */
+  :root {
+    --crust: #11111b;
+    --mantle: #181825;
+    --base: #1e1e2e;
+    --surface0: #313244;
+    --surface1: #45475a;
+    --overlay0: #6c7086;
+    --subtext0: #a6adc8;
+    --text: #cdd6f4;
+    --lavender: #b4befe;
+    --blue: #89b4fa;
+    --mauve: #cba6f7;
+    --green: #a6e3a1;
+    --peach: #fab387;
+
+    --accent: var(--mauve);
+    --measure: 62ch;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html {
+    background: var(--base);
+    color: var(--text);
+    font-family: ui-monospace, "JetBrains Mono", "Iosevka", "Fira Code",
+                 "SF Mono", Menlo, Consolas, monospace;
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    max-width: calc(var(--measure) + 4rem);
+    margin: 0 auto;
+    padding: 6rem 2rem 5rem;
+  }
+
+  ::selection { background: var(--mauve); color: var(--crust); }
+
+  a {
+    color: var(--blue);
+    text-decoration: none;
+    border-bottom: 1px solid var(--surface1);
+  }
+  a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-bottom-color: transparent;
+  }
+
+  header { margin-bottom: 4.5rem; }
+
+  h1 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    color: var(--text);
+  }
+
+  h1::after {
+    content: "";
+    display: inline-block;
+    width: 0.55em;
+    height: 1.05em;
+    margin-left: 0.2em;
+    vertical-align: -0.12em;
+    background: var(--accent);
+    animation: blink 1.2s steps(1) infinite;
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    h1::after { animation: none; }
+  }
+
+  .tagline {
+    margin-top: 0.75rem;
+    max-width: var(--measure);
+    color: var(--subtext0);
+  }
+
+  nav {
+    margin-top: 1.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+  }
+
+  section { margin-bottom: 4rem; }
+
+  h2 {
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--surface0);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--accent);
+  }
+
+  p { max-width: var(--measure); }
+  p + p { margin-top: 1rem; }
+
+  ul { list-style: none; }
+
+  .projects li {
+    padding: 0.9rem 0 0.9rem 1rem;
+    border-left: 2px solid var(--surface0);
+  }
+  .projects li:hover,
+  .projects li:focus-within { border-left-color: var(--accent); }
+  .projects li + li { margin-top: 0.25rem; }
+
+  .projects .name { font-weight: 700; }
+  .projects .desc { margin-top: 0.15rem; color: var(--subtext0); max-width: var(--measure); }
+  .projects .meta { margin-top: 0.35rem; font-size: 0.875rem; color: var(--overlay0); }
+
+  dl {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    gap: 0.4rem 1rem;
+  }
+  dt { color: var(--overlay0); }
+
+  footer {
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--surface0);
+    font-size: 0.875rem;
+    color: var(--overlay0);
+  }
+
+  @media (max-width: 34rem) {
+    body { padding: 3.5rem 1.25rem 3rem; }
+    h1 { font-size: 1.75rem; }
+    dl { grid-template-columns: 1fr; gap: 0; }
+    dd { margin-bottom: 0.75rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Socat :3</h1>
+  <p class="tagline">I'm socat, a FOSS enthusiast and developer from Europe.</p>
+  <nav aria-label="Primary">
+    <a href="#about">about</a>
+    <a href="#projects">projects</a>
+    <a href="#contact">contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section id="about">
+    <h2>about</h2>
+    <p>
+      hi! my name is socat, I'm a FOSS enthusiast and developer from Europe. I am very interested in the open source world and especially Linux.
+    </p>
+    <p>
+  I use <a href="https://github.com/finix-community/finix">Finix</a> on my main computer,
+  and <a href="https://github.com/ginix-org/ginix">Ginix</a> on my laptop. I'm currently learning the <a href="https://ziglang.org">Zig</a> programming language and working on <a href="https://github.com/socatlolmeow/drift">Drift</a>.
+</p>
+  </section>
+
+  <section id="projects">
+    <h2>projects</h2>
+    <ul class="projects">
+      <li>
+        <div class="name"><a href="https://github.com/socatlolmeow/drift">Drift</a></div>
+        <div class="desc">A modern, configurable YouTube Music terminal client with Vim controls, Last.fm scrobbling and more.</div>
+        <div class="meta">Rust : gpl-v3.0</div>
+      </li>
+      <li>
+        <div class="name"><a href="https://github.com/socatlolmeow/boomer-c">boomer-c</a></div>
+        <div class="desc">Tsoding's boomer application rewritten in C</div>
+        <div class="meta">C : gpl-v3.0</div>
+      </li>
+      
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>contact</h2>
+    <dl>
+      <dt>email</dt>
+      <dd><a href="mailto:socatlol@proton.me">socatlol@proton.me</a></dd>
+      <dt>github</dt>
+      <dd><a href="https://github.com/socatlolmeow">github.com/socatlolmeow</a></dd>
+      <dt>discord</dt>
+      <dd><a href="https://discord.com/users/1564675556648296546">1564675556648296546 : @sokatze</a></dd>
+    </dl>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 socat.lol
+</footer>
+
+</body>
+</html>
